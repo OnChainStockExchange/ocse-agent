@@ -1,0 +1,33 @@
+{
+    "name": "ocse-trader-agent",
+    "version": "1.0.0",
+    "description": "OCSE Autonomous Trading Agent",
+    "main": "src/index.ts",
+    "scripts": {
+        "start": "tsx src/index.ts",
+        "dev": "tsx watch src/index.ts",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "ai",
+        "agent",
+        "solana",
+        "trading"
+    ],
+    "author": "OCSE",
+    "license": "MIT",
+    "dependencies": {
+        "@anthropic-ai/sdk": "^0.36.3",
+        "@solana/web3.js": "^1.89.1",
+        "bs58": "^5.0.0",
+        "cheerio": "^1.0.0-rc.12",
+        "clsx": "^2.1.1",
+        "dotenv": "^16.4.1",
+        "tailwind-merge": "^2.2.1"
+    },
+    "devDependencies": {
+        "@types/node": "^20.11.16",
+        "tsx": "^4.7.0",
+        "typescript": "^5.3.3"
+    }
+}

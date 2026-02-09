@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+        "massive": {
+            "command": "uvx",
+            "args": [
+                "--from",
+                "git+https://github.com/massive-com/mcp_massive@v0.6.0",
+                "mcp_massive"
+            ],
+            "env": {
+                "MASSIVE_API_KEY": "k9OKULSrbRXrLaHSNpX2HD17HlZpKQvr"
+            }
+        }
+    }
+}
